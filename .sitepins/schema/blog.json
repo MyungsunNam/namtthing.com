@@ -1,5 +1,5 @@
 {
-  "file": "exampleSite/content/english/blog/post-1.md",
+  "file": "content/english/blog/hello-namtthing.md",
   "name": "blog",
   "fileType": "md",
   "fmType": "yaml",
@@ -53,6 +53,20 @@
       "type": "string",
       "value": "",
       "defaultValue": ""
+    },
+    {
+      "name": "series",
+      "label": "Series",
+      "type": "Array",
+      "value": [],
+      "defaultValue": ""
+    },
+    {
+      "name": "series_weight",
+      "label": "Series reading order",
+      "type": "number",
+      "value": 1,
+      "defaultValue": 1
     },
     {
       "name": "tags",

@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <section class="section">
+    <div class="container max-w-3xl">
+      <a class="text-sm underline" href="{{ .Parent.RelPermalink }}">모든 시리즈</a>
+      <h1 class="mt-4 mb-4">{{ .LinkTitle }}</h1>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      {{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
+      <h2 class="h4 mt-10 mb-4">목차</h2>
+      {{ if .Pages }}
+      <ol class="list-decimal pl-6">
+        {{ range .Pages }}
+          <li class="border-b border-border py-3"><a class="hover:underline" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+        {{ end }}
+      </ol>
+      {{ else }}
+        <p>아직 발행된 글이 없어요.</p>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

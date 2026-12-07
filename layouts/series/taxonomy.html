@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <section class="section">
+    <div class="container">
+      <h1 class="mb-10">{{ .Title }}</h1>
+      <div class="row">
+        {{ range .Pages.ByWeight }}
+          <article class="md:col-6 mb-6">
+            <a class="block border-l-4 border-primary bg-light p-6 hover:underline" href="{{ .RelPermalink }}">
+              <h2 class="h3">{{ .LinkTitle }}</h2>
+              {{ with .Description }}<p class="mt-2">{{ . }}</p>{{ end }}
+              <p class="mt-4 text-sm">{{ len .Pages }}편</p>
+            </a>
+          </article>
+        {{ else }}
+          <p>아직 발행된 시리즈가 없어요. <a class="underline" href="{{ "blog/" | relLangURL }}">블로그 글 보기</a></p>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

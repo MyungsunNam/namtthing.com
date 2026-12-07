@@ -24,6 +24,11 @@ defaultContentLanguageInSubdir = false
 ID = 'G-MEASUREMENT_ID' # see https://gohugo.io/templates/internal/#configure-google-analytics
 
 ########################## Permalinks ############################
+[taxonomies]
+category = "categories"
+tag = "tags"
+series = "series"
+
 [permalinks.page]
 "pages" = "/:slugorcontentbasename/"
 
